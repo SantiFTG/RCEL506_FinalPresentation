@@ -4,7 +4,7 @@ RCEL 506 Final Project - Matthew Reed and Santiago Flórez-Tascón, Rice Univers
 
 - Streamlit app: https://rcel506finalpresentation.streamlit.app/
 - Final presentation: `RCEL506_FinalPresentation.pdf`
-- OWLET-AI evaluation: `OWLET_Q&A_FlorezTasconGamero_Santiago (1).pdf` & 
+- OWLET-AI evaluation: `OWLET_Q&A_FlorezTasconGamero_Santiago (1).pdf` & `Exit Interview - Matthew Reed.pdf`
 
 ## Executive Summary
 
