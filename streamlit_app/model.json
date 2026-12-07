@@ -1,0 +1,40 @@
+{
+  "intercept": 1.8147082759675515,
+  "coefficients": {
+    "turf": 0.035637804085282346,
+    "indoor": 5.799929569779726e-05,
+    "cold": -0.0032297330840458075,
+    "wind": -0.0004157450455490006,
+    "short_rest": -0.037378103343677645,
+    "days_to_next": -0.0346031363388995,
+    "home": -0.03507505383850269,
+    "div_game": -0.0022083742894330838,
+    "week": -0.004016736237553258,
+    "season_trend": 0.016629258057592106,
+    "helmet_rule_2018": -0.03780601858209489,
+    "kickoff_2024": 0.07858810158757285,
+    "on_report_entering": -0.008045891171902167,
+    "team_last4": 0.04259570088603607,
+    "team_prev_season": 0.10919216609593754,
+    "league_prev_season": -0.22732236283976948
+  },
+  "features": ["turf", "indoor", "cold", "wind", "short_rest", "days_to_next", "home", "div_game", "week",
+               "season_trend", "helmet_rule_2018", "kickoff_2024", "on_report_entering", "team_last4",
+               "team_prev_season", "league_prev_season"],
+  "league_avg_last_season": 4.2109375,
+  "risk_deciles": [3.5235630089467604, 3.767931498017738, 3.9311592873396717, 4.088678081675894,
+                   4.199407483994719, 4.350741545314752, 4.505956921111921, 4.690554883563596, 4.902776814310225],
+  "hypotheses": [
+    {"ID": "H1", "Hypothesis": "Turf -> lower-body injuries", "Rate ratio": 1.05445848012622, "95% CI low": 1.0166146635204591, "95% CI high": 1.0937110453037664, "p-value": 0.0044598184570514435, "p (Holm)": 0.017839273828205774, "Verdict": "Supported"},
+    {"ID": "H2", "Hypothesis": "Cold (<50F) -> concussions", "Rate ratio": 1.1568616931419586, "95% CI low": 1.0172914289066946, "95% CI high": 1.3155807067966854, "p-value": 0.026327019487252065, "p (Holm)": 0.0789810584617562, "Verdict": "Not supported"},
+    {"ID": "H3", "Hypothesis": "Short rest -> injuries", "Rate ratio": 0.9580394245010202, "95% CI low": 0.9062314636565586, "95% CI high": 1.0128091726090043, "p-value": 0.1307186179583489, "p (Holm)": 0.1307186179583489, "Verdict": "Not supported"},
+    {"ID": "H4", "Hypothesis": "2024 kickoff rule -> injuries", "Rate ratio": 1.042081840120895, "95% CI low": 0.9976962566805575, "95% CI high": 1.0884420526170675, "p-value": 0.06343309475252086, "p (Holm)": 0.12686618950504172, "Verdict": "Not supported"},
+    {"ID": "H5", "Hypothesis": "2018 helmet rule -> head injuries", "Rate ratio": 0.6572816091570872, "95% CI low": 0.5451546902180907, "95% CI high": 0.7924706904077069, "p-value": 1.0956342590210225e-05, "p (Holm)": 5.4781712951051125e-05, "Verdict": "Supported"}
+  ],
+  "test_results": {
+    "Naive (historical avg)": {"MAE": 1.6505, "RMSE": 2.0993, "Poisson deviance": 1.1976},
+    "Last season's avg": {"MAE": 1.6385, "RMSE": 2.0816, "Poisson deviance": 1.1781},
+    "Poisson regression": {"MAE": 1.59, "RMSE": 2.0187, "Poisson deviance": 1.1095},
+    "Gradient boosting": {"MAE": 1.5861, "RMSE": 2.0203, "Poisson deviance": 1.1119}
+  }
+}
