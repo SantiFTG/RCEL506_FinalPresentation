@@ -36,12 +36,11 @@ Team medical and performance staff could use it to plan practice load and roster
 
 | File / folder | Description |
 |---|---|
-| `NFL_Injury_Risk_Final.ipynb` | Main notebook: loads the data, builds the dataset, runs the hypothesis tests, compares the model to the baselines, and exports the model |
-| `data/team_games.csv` | The final dataset the notebook creates (7,829 rows) |
+| `RCEL506_NFL_Injury_Risk_Final.ipynb` | Main notebook: loads the data, builds the dataset, runs the hypothesis tests, compares the model to the baselines, and exports the model |
+| `team_games.csv` | The final dataset the notebook creates (7,829 rows) |
 | `streamlit_app/` | Code for the Streamlit app (`app.py`), the exported model, and its requirements |
-| `presentation/` | Final presentation (PDF) |
-| `OWLET_Evaluation.pdf` | One-page OWLET-AI performance evaluation |
-| `owlet/` | Python script used to generate the OWLET report |
+| `RCEL506_FinalPresentation` | Final presentation (PDF) |
+| `OWLET_Q&A_FlorezTasconGamero_Santiago (1).pdf` & `Exit Interview - Matthew Reed.pdf` | One-page OWLET-AI performance evaluation |
 | `requirements.txt` | Python packages needed to run the notebook |
 
 ## Data
