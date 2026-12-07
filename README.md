@@ -52,11 +52,11 @@ What we predict: the number of players who show up on a team's next injury repor
 
 ## How to run it
 
-Google Colab (easiest): open `NFL_Injury_Risk_Final.ipynb` in Colab and click Runtime > Run all. It takes about a minute.
+Google Colab (easiest): open `RCEL506_NFL_Injury_Risk_Final.ipynb` in Colab and click Runtime > Run all. It takes about a minute.
 
 Running it locally:
     pip install -r requirements.txt
-    jupyter notebook NFL_Injury_Risk_Final.ipynb
+    jupyter notebook RCEL506_NFL_Injury_Risk_Final.ipynb
 
 Section 0 of the notebook has the main settings (test seasons, cold temperature threshold, short rest definition, significance level), so you can change them and re-run.
 
