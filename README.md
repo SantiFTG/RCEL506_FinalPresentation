@@ -3,7 +3,7 @@
 RCEL 506 Final Project - Matthew Reed and Santiago Flórez-Tascón, Rice University (Fall 2026)
 
 - Streamlit app: https://rcel506finalpresentation.streamlit.app/
-- Final presentation: see the `` folder
+- Final presentation: `RCEL506_FinalPresentation.pdf`
 - OWLET-AI evaluation: ``
 
 ## Executive Summary
